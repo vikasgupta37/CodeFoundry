@@ -1,0 +1,357 @@
+{
+  "version": "0.25.0",
+  "tag": "v0.25.0",
+  "commit": "fdba28fc411e47e8765420a1a063b4918fce3def",
+  "source": "https://github.com/harbor-framework/harbor",
+  "files": [
+    {
+      "file": "models/task/config.py",
+      "source_sha256": "ac9f5d19e2cd311b2fe1c9d885c89fe21a98270613ae4546640b823540bf2163",
+      "installed_sha256": "ac9f5d19e2cd311b2fe1c9d885c89fe21a98270613ae4546640b823540bf2163",
+      "match": true
+    },
+    {
+      "file": "models/task/task.py",
+      "source_sha256": "774291c33eb02525da252c2fcb8a791053b2c8b08522018d9bbe13bb5aedfd61",
+      "installed_sha256": "774291c33eb02525da252c2fcb8a791053b2c8b08522018d9bbe13bb5aedfd61",
+      "match": true
+    },
+    {
+      "file": "models/trial/paths.py",
+      "source_sha256": "9a6ac7597e93133910a5669f37f70c1d78cab0623d428023e47d6cc0814db584",
+      "installed_sha256": "9a6ac7597e93133910a5669f37f70c1d78cab0623d428023e47d6cc0814db584",
+      "match": true
+    },
+    {
+      "file": "cli/jobs.py",
+      "source_sha256": "4f6fef566e2e5376630d77e83b64c16c77b0ec3e9fc9057a42c244288eb18271",
+      "installed_sha256": "4f6fef566e2e5376630d77e83b64c16c77b0ec3e9fc9057a42c244288eb18271",
+      "match": true
+    },
+    {
+      "file": "environments/docker/docker-compose-build.yaml",
+      "source_sha256": "e363cbb606a6a2b9781b8e7c26fb31a83140536d4d55c4a3cb937e3d176b762f",
+      "installed_sha256": "e363cbb606a6a2b9781b8e7c26fb31a83140536d4d55c4a3cb937e3d176b762f",
+      "match": true
+    },
+    {
+      "file": "agents/oracle.py",
+      "source_sha256": "0e29a51f732290748eef67eb6f53987f0305c437399d0325e1f15d2bf3d2acfc",
+      "installed_sha256": "0e29a51f732290748eef67eb6f53987f0305c437399d0325e1f15d2bf3d2acfc",
+      "match": true
+    },
+    {
+      "file": "verifier/verifier.py",
+      "source_sha256": "fc5d9fc6d27ac6eca57a3504f6853e094b0c50f4d965708e72d9c237ad30da34",
+      "installed_sha256": "fc5d9fc6d27ac6eca57a3504f6853e094b0c50f4d965708e72d9c237ad30da34",
+      "match": true
+    },
+    {
+      "file": "environments/docker/docker.py",
+      "source_sha256": "4f74e08941b3534864643405dd6ff43543597248539d7f5de7208ec5c2f5b511",
+      "installed_sha256": "4f74e08941b3534864643405dd6ff43543597248539d7f5de7208ec5c2f5b511",
+      "match": true
+    },
+    {
+      "file": "agents/nop.py",
+      "source_sha256": "21b6a9b32e5da3bac32c14c50af63435260ebd7455ebb693edb1005874c60157",
+      "installed_sha256": "21b6a9b32e5da3bac32c14c50af63435260ebd7455ebb693edb1005874c60157",
+      "match": true
+    },
+    {
+      "file": "trial/single_step.py",
+      "source_sha256": "ea318d64387014169a54b73f6aa7aa588c7095256d02a3cb518f2d4d8fa9e73e",
+      "installed_sha256": "ea318d64387014169a54b73f6aa7aa588c7095256d02a3cb518f2d4d8fa9e73e",
+      "match": true
+    },
+    {
+      "file": "trial/trial.py",
+      "source_sha256": "d6ab11b45f5d90d5cb898c5eaf1fb5aec113860c041f35034109ad464939ca96",
+      "installed_sha256": "d6ab11b45f5d90d5cb898c5eaf1fb5aec113860c041f35034109ad464939ca96",
+      "match": true
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "rev-parse",
+        "--git-dir"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "fd03f16fc5ad8be70d6e0491fa2e029bc4a31f5b0de6d4adf8e7dd709d23840f",
+      "elapsed_seconds": 0.062
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "v0.25.0^{commit}"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "5e4e3a625ca0659d788ad70b5e480c92437be50530c55cb00e5e1fa14b2a951e",
+      "elapsed_seconds": 0.094
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/models/task/config.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "ac9f5d19e2cd311b2fe1c9d885c89fe21a98270613ae4546640b823540bf2163",
+      "elapsed_seconds": 0.094
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/models/task/task.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "774291c33eb02525da252c2fcb8a791053b2c8b08522018d9bbe13bb5aedfd61",
+      "elapsed_seconds": 0.063
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/models/trial/paths.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "9a6ac7597e93133910a5669f37f70c1d78cab0623d428023e47d6cc0814db584",
+      "elapsed_seconds": 0.063
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/cli/jobs.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "4f6fef566e2e5376630d77e83b64c16c77b0ec3e9fc9057a42c244288eb18271",
+      "elapsed_seconds": 0.078
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/environments/docker/docker-compose-build.yaml"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "e363cbb606a6a2b9781b8e7c26fb31a83140536d4d55c4a3cb937e3d176b762f",
+      "elapsed_seconds": 0.078
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/agents/oracle.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "0e29a51f732290748eef67eb6f53987f0305c437399d0325e1f15d2bf3d2acfc",
+      "elapsed_seconds": 0.079
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/verifier/verifier.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "fc5d9fc6d27ac6eca57a3504f6853e094b0c50f4d965708e72d9c237ad30da34",
+      "elapsed_seconds": 0.062
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/environments/docker/docker.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "4f74e08941b3534864643405dd6ff43543597248539d7f5de7208ec5c2f5b511",
+      "elapsed_seconds": 0.063
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/agents/nop.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "21b6a9b32e5da3bac32c14c50af63435260ebd7455ebb693edb1005874c60157",
+      "elapsed_seconds": 0.078
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/trial/single_step.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "ea318d64387014169a54b73f6aa7aa588c7095256d02a3cb518f2d4d8fa9e73e",
+      "elapsed_seconds": 0.062
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/harbor-source",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\harbor-source",
+        "show",
+        "fdba28fc411e47e8765420a1a063b4918fce3def:src/harbor/trial/trial.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "d6ab11b45f5d90d5cb898c5eaf1fb5aec113860c041f35034109ad464939ca96",
+      "elapsed_seconds": 0.062
+    }
+  ],
+  "help_command": [
+    "C:\\MY PROJECT\\CodeFoundry\\.venv\\Scripts\\harbor.exe",
+    "run",
+    "--help"
+  ],
+  "help_exit": 0,
+  "help_stdout_sha256": "c45bb1579d6ccc85d71db3000014d7c7675b2255b6e540862b126993ce21292b",
+  "checked_cli_flags": [
+    "-p",
+    "-a",
+    "-k",
+    "-o",
+    "--no-delete",
+    "-y",
+    "--force-build",
+    "--max-retries"
+  ],
+  "verified_utc": "2026-11-30T11:26:58.325202+00:00",
+  "source_checks": {
+    "Docker build context": {
+      "file": "environments/docker/docker.py",
+      "lines": [
+        275
+      ]
+    },
+    "Compose build context": {
+      "file": "environments/docker/docker-compose-build.yaml",
+      "lines": [
+        4
+      ]
+    },
+    "Single-step execution order": {
+      "file": "trial/single_step.py",
+      "lines": [
+        40,
+        51
+      ]
+    },
+    "Oracle stages private solution": {
+      "file": "agents/oracle.py",
+      "lines": [
+        102,
+        104
+      ]
+    },
+    "Verifier stages tests": {
+      "file": "verifier/verifier.py",
+      "lines": [
+        220
+      ]
+    },
+    "Harbor checksum recorded in trial": {
+      "file": "trial/trial.py",
+      "lines": [
+        1192
+      ]
+    }
+  }
+}

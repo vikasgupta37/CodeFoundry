@@ -1,0 +1,199 @@
+{
+  "commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "sha256": "1d8f0e9af8468cf33214dc2459f97cd74dec47fee3ef6ae41535fd4c2e2da743",
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/click",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\click",
+        "ls-tree",
+        "-r",
+        "-t",
+        "-z",
+        "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "34e60fa838040b9184f8347d0487a88ad956f7d706ca8fb2766740e66ef32496",
+      "elapsed_seconds": 0.062
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/click",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\click",
+        "rev-parse",
+        "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1^{tree}"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "22bdf296d3e517f7aab0a719aa1a2eedddac30f6661d45be9d4c35b2d0e2dc83",
+      "elapsed_seconds": 0.063
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/MY PROJECT/CodeFoundry/.local/click",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\MY PROJECT\\CodeFoundry\\.local\\click",
+        "pack-objects",
+        "--stdout"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "1d8f0e9af8468cf33214dc2459f97cd74dec47fee3ef6ae41535fd4c2e2da743",
+      "elapsed_seconds": 0.125
+    },
+    {
+      "argv": [
+        "git",
+        "init",
+        "-q",
+        "--bare",
+        "C:\\Users\\VIKASG~1\\AppData\\Local\\Temp\\tmpvlw_llzh\\tree.git"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/Users/VIKAS GUPTA/AppData/Local/Temp/tmpvlw_llzh/tree.git",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\Users\\VIKAS GUPTA\\AppData\\Local\\Temp\\tmpvlw_llzh\\tree.git",
+        "rev-parse",
+        "--git-dir"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "eb4bd64f7014f7d42e9d358035802242741b974e8dfcd37c59f9c21ce29d781e",
+      "elapsed_seconds": 0.062
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/Users/VIKAS GUPTA/AppData/Local/Temp/tmpvlw_llzh/tree.git",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\Users\\VIKAS GUPTA\\AppData\\Local\\Temp\\tmpvlw_llzh\\tree.git",
+        "index-pack",
+        "--stdin"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "10a8dabfc3166c8cdd8cebdf805ba23e0be66b3376423af47794463c6b05d1b1",
+      "elapsed_seconds": 0.11
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/Users/VIKAS GUPTA/AppData/Local/Temp/tmpvlw_llzh/tree.git",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\Users\\VIKAS GUPTA\\AppData\\Local\\Temp\\tmpvlw_llzh\\tree.git",
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1^{commit}"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "c3b715e1927e28b6c058fbfda669f327410c67d34b8cc561c7f22c3ab278868d",
+      "elapsed_seconds": 0.062
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/Users/VIKAS GUPTA/AppData/Local/Temp/tmpvlw_llzh/tree.git",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\Users\\VIKAS GUPTA\\AppData\\Local\\Temp\\tmpvlw_llzh\\tree.git",
+        "fsck",
+        "--strict",
+        "--no-dangling",
+        "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 0.156
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/Users/VIKAS GUPTA/AppData/Local/Temp/tmpvlw_llzh/tree.git",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\Users\\VIKAS GUPTA\\AppData\\Local\\Temp\\tmpvlw_llzh\\tree.git",
+        "cat-file",
+        "--batch-all-objects",
+        "--batch-check=%(objectname)"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "3b8c3fc50f8dd6ebd538d701d397871891b41f644b9d8ad256825d3756f74fd5",
+      "elapsed_seconds": 0.063
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/Users/VIKAS GUPTA/AppData/Local/Temp/tmpvlw_llzh/tree.git",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\Users\\VIKAS GUPTA\\AppData\\Local\\Temp\\tmpvlw_llzh\\tree.git",
+        "ls-tree",
+        "-r",
+        "-t",
+        "-z",
+        "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "34e60fa838040b9184f8347d0487a88ad956f7d706ca8fb2766740e66ef32496",
+      "elapsed_seconds": 0.062
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "safe.directory=C:/Users/VIKAS GUPTA/AppData/Local/Temp/tmpvlw_llzh/tree.git",
+        "-c",
+        "core.fsmonitor=false",
+        "--no-replace-objects",
+        "-C",
+        "C:\\Users\\VIKAS GUPTA\\AppData\\Local\\Temp\\tmpvlw_llzh\\tree.git",
+        "rev-parse",
+        "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1^{tree}"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "22bdf296d3e517f7aab0a719aa1a2eedddac30f6661d45be9d4c35b2d0e2dc83",
+      "elapsed_seconds": 0.063
+    }
+  ],
+  "verified_snapshot": 1
+}

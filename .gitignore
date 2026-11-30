@@ -1,0 +1,16 @@
+.local/
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+runs/
+config.local.toml
+evidence/*/.lock
+evidence/*/baseline/*.pack
+evidence/*/baseline/environment/source.pack

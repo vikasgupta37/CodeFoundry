@@ -1,0 +1,71 @@
+{
+  "status": "incomplete",
+  "run_state": "blocked",
+  "requested": 5,
+  "accepted": 0,
+  "packages": [],
+  "reason": "docker: Start a Linux Docker Engine or Docker Desktop in Linux container mode and check docker info. compose: Enable Docker Compose v2 for Harbor.",
+  "stop_type": "prerequisite",
+  "fixture": false,
+  "candidates": [],
+  "baseline": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "upstream": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "usage": [],
+  "elapsed_seconds": 27.496328353881836,
+  "checks": {
+    "python": {
+      "ok": true,
+      "output": "3.12.14",
+      "remedy": "Use Python 3.12+"
+    },
+    "git": {
+      "ok": true,
+      "command": [
+        "git",
+        "--version"
+      ],
+      "output": "git version 2.56.1.windows.1",
+      "remedy": ""
+    },
+    "docker": {
+      "ok": false,
+      "command": [
+        "docker",
+        "info",
+        "--format",
+        "{{.OSType}}"
+      ],
+      "output": "docker unavailable or timed out: [WinError 2] The system cannot find the file specified",
+      "remedy": "Start a Linux Docker Engine or Docker Desktop in Linux container mode and check docker info."
+    },
+    "compose": {
+      "ok": false,
+      "command": [
+        "docker",
+        "compose",
+        "version",
+        "--short"
+      ],
+      "output": "docker unavailable or timed out: [WinError 2] The system cannot find the file specified",
+      "remedy": "Enable Docker Compose v2 for Harbor."
+    },
+    "harbor": {
+      "ok": true,
+      "command": [
+        "C:\\MY PROJECT\\CodeFoundry\\.venv\\Scripts\\harbor.exe",
+        "--version"
+      ],
+      "output": "0.25.0",
+      "remedy": ""
+    }
+  },
+  "model_settings": {
+    "endpoint_set": false,
+    "model": null,
+    "credential_present": false,
+    "calls_limit": 0,
+    "tokens_limit": 0
+  },
+  "baseline_verification": {},
+  "manual_interventions": []
+}

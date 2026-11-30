@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "status": "blocked",
+  "config": {
+    "provider": {
+      "kind": "openai-compatible",
+      "endpoint": "",
+      "model": "",
+      "credential_env": "CODEFOUNDRY_API_KEY",
+      "output_limit_field": "max_completion_tokens",
+      "output_tokens": 5000,
+      "timeout_seconds": 120
+    },
+    "limits": {
+      "calls": 0,
+      "tokens": 0,
+      "duration_seconds": 21600,
+      "candidate_surplus": 4,
+      "repair_attempts": 2,
+      "malformed_retries": 1,
+      "dollars": null,
+      "input_price": null,
+      "output_price": null
+    }
+  },
+  "repo": "C:\\MY PROJECT\\CodeFoundry\\.local\\click",
+  "revision": "8.5.1",
+  "upstream_ref": "refs/remotes/origin/main",
+  "count": 5,
+  "fixture": false,
+  "created": 1796033225.2755198,
+  "elapsed_seconds": 27.496328353881836,
+  "candidates": [],
+  "interventions": [],
+  "reason": "docker: Start a Linux Docker Engine or Docker Desktop in Linux container mode and check docker info. compose: Enable Docker Compose v2 for Harbor.",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "upstream_commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "checks": {
+    "python": {
+      "ok": true,
+      "output": "3.12.14",
+      "remedy": "Use Python 3.12+"
+    },
+    "git": {
+      "ok": true,
+      "command": [
+        "git",
+        "--version"
+      ],
+      "output": "git version 2.56.1.windows.1",
+      "remedy": ""
+    },
+    "docker": {
+      "ok": false,
+      "command": [
+        "docker",
+        "info",
+        "--format",
+        "{{.OSType}}"
+      ],
+      "output": "docker unavailable or timed out: [WinError 2] The system cannot find the file specified",
+      "remedy": "Start a Linux Docker Engine or Docker Desktop in Linux container mode and check docker info."
+    },
+    "compose": {
+      "ok": false,
+      "command": [
+        "docker",
+        "compose",
+        "version",
+        "--short"
+      ],
+      "output": "docker unavailable or timed out: [WinError 2] The system cannot find the file specified",
+      "remedy": "Enable Docker Compose v2 for Harbor."
+    },
+    "harbor": {
+      "ok": true,
+      "command": [
+        "C:\\MY PROJECT\\CodeFoundry\\.venv\\Scripts\\harbor.exe",
+        "--version"
+      ],
+      "output": "0.25.0",
+      "remedy": ""
+    }
+  },
+  "active_since": null,
+  "stop_type": "prerequisite",
+  "model_settings": {
+    "endpoint_set": false,
+    "model": null,
+    "credential_present": false,
+    "calls_limit": 0,
+    "tokens_limit": 0
+  }
+}

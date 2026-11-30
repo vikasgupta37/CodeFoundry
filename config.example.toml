@@ -1,0 +1,21 @@
+[provider]
+kind = "openai-compatible"
+endpoint = ""
+model = ""
+credential_env = "CODEFOUNDRY_API_KEY"
+output_tokens = 5000
+timeout_seconds = 120
+output_limit_field = "max_completion_tokens"
+
+[limits]
+# Zero disables live calls. Set both caps explicitly before generation.
+calls = 0
+tokens = 0
+repair_attempts = 2
+malformed_retries = 1
+duration_seconds = 21600
+candidate_surplus = 4
+# Optional USD per million tokens. Supply all three for a monetary cap.
+# input_price = 1.0
+# output_price = 5.0
+# dollars = 2.0
