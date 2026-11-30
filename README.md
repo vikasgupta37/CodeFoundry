@@ -4,6 +4,49 @@ CodeFoundry turns a local Pallets Click clone into independently graded feature-
 
 **Submission status on this machine — 0 of 5 accepted.** The repository and Harbor schema were inspected. The recorded run stopped at the Linux Docker and Compose prerequisite check. Live generation also needs an endpoint, model, credential and positive usage limits. The normal test suite uses fixtures and needs no model account. See the [run report](evidence/click-8.5.1/report.html), [machine-readable evidence](evidence/click-8.5.1/report.json) and [failure analysis](docs/submission.md).
 
+## Workflow
+
+Each task starts from the same pinned Click release. The planner also checks upstream `main` for existing implementations of the proposed behavior.
+
+```mermaid
+flowchart TD
+    refs["Pin the release and upstream revisions"] --> baseline["Build Click and run its regression suite"]
+    baseline --> plan["Propose features and assess novelty"]
+    plan --> build["Write feature tests, a reference patch and a mutant"]
+    build --> review["Review and package the candidate"]
+    review --> trials{"Do all three Harbor trials pass?"}
+    trials -->|Yes| exportTask["Export the verified task"]
+    trials -->|Repair available| build
+    trials -->|Repairs exhausted| reject["Reject the candidate"]
+```
+
+| Harbor trial | What the feature tests must show |
+| --- | --- |
+| Nop | On unmodified Click, every feature test fails with its expected missing-behavior assertion. |
+| Oracle | With the reference patch applied, every feature test passes. |
+| Mutation | The designated test executes a deliberately changed line and fails a behavioral assertion. |
+
+All three trials must also pass the required Click regression tests.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    cli["CodeFoundry CLI"] --> run["Run controller"]
+    run --> repo["Repository analyzer"]
+    repo -->|reads| git[("Local Click clone")]
+    run --> session["Provider session"]
+    session -->|requests| api["Model API"]
+    run --> pack["Task packager"]
+    pack -->|task files| validate["Validator and scorer"]
+    run --> validate
+    validate -->|runs trials| harbor["Harbor on Docker"]
+    run -->|saves evidence and exports| files[("Run directory")]
+    files -->|feeds| reports["HTML and JSON reports"]
+```
+
+The run directory holds the model responses, reviewed patches and trial results that `resume` checks before reusing completed work. [Run directory layout](docs/design.md#run-layout)
+
 ## Set up
 
 Use Python 3.12 or later, Git and uv. Live validation requires a Linux Docker daemon with BuildKit, Compose v2 and Harbor's no-network policy support. The CLI checks the running environment. A project-local virtual environment contains the factory and Harbor.
